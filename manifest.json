@@ -1,0 +1,59 @@
+{
+  "manifest_version": 3,
+  "name": "Clawdbot for Thunderbird",
+  "description": "AI-powered email assistant using Clawdbot to help compose, summarize, and analyze emails",
+  "version": "1.0.0",
+  "author": "Fernando Paz <paz.fernando@gmail.com>",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "clawdbot@thunderbird.extension",
+      "strict_min_version": "128.0"
+    }
+  },
+  "icons": {
+    "16": "icons/clawdbot-16.svg",
+    "32": "icons/clawdbot-32.svg",
+    "48": "icons/clawdbot-48.svg",
+    "64": "icons/clawdbot-64.svg",
+    "128": "icons/clawdbot-128.svg"
+  },
+  "background": {
+    "scripts": ["background/background.js"],
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Clawdbot Assistant",
+    "default_icon": {
+      "16": "icons/clawdbot-16.svg",
+      "32": "icons/clawdbot-32.svg"
+    },
+    "default_popup": "popup/popup.html"
+  },
+  "message_display_action": {
+    "default_title": "Analyze with Clawdbot",
+    "default_icon": {
+      "16": "icons/clawdbot-16.svg",
+      "32": "icons/clawdbot-32.svg"
+    },
+    "default_popup": "message-popup/message-popup.html"
+  },
+  "compose_action": {
+    "default_title": "Compose with Clawdbot",
+    "default_icon": {
+      "16": "icons/clawdbot-16.svg",
+      "32": "icons/clawdbot-32.svg"
+    },
+    "default_popup": "compose-popup/compose-popup.html"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": false,
+    "browser_style": true
+  },
+  "permissions": [
+    "storage",
+    "messagesRead",
+    "compose",
+    "accountsRead"
+  ]
+}
